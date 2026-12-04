@@ -17,7 +17,7 @@
 
 ### 👨‍💻 About Me
 
-- 🧠 23 y/o Software Developer & Builder from Pakistan  
+- 🧠 24 y/o Software Developer & Builder from Pakistan  
 - 🏢 Founder of **Durrani Arts** — working on **custom signage, acrylic fabrication & branding solutions**, while building its digital presence  
 - 🚀 Passionate about building **products**, **AI tools**, and **developer-first systems**
 - 🔗 Bridging **physical business + software systems** (automation, workflows, digital experiences)
