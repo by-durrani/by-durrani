@@ -31,7 +31,7 @@
 ### 🧰 Toolbox
 
 #### 💻 Frontend  
-`React` `Next.js 13+ (App Router + Pages Router)` `TypeScript` `Tailwind CSS` `shadcn/ui` `Material-UI` `Framer Motion` `SWR` `Zustand` `gsap`
+`React` `Next.js 16+ (App Router + Pages Router)` `TypeScript` `Tailwind CSS` `shadcn/ui` `Material-UI` `Framer Motion` `SWR` `Zustand` `gsap`
 
 #### 📱 Mobile Development  
 `React Native (CLI & Expo)` `NativeWind` `AsyncStorage`
